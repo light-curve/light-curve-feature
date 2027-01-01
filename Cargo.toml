@@ -70,7 +70,7 @@ thread_local = "1.1"
 unzip3 = "1"
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 clap = { version = "4", features = ["derive", "wrap_help"] }
 criterion = "0.8"
 hyperdual = "1.1"
